@@ -25,3 +25,6 @@ ________________________________________________________________________________
 
 **What are the versions of executable binaries, which are tagged as Pre-release?**
 - Pre-release versions are generally not optimized binaries which can work fine but are slow and takes more disk space than Optimized binaries.
+
+**What can we expect in the future?**
+- Well, It is really great to push Updates. Apparently it also takes too much time and need great dedication to bring up any ideas into reality. For an instance, Initially we only had two options in our project which is to select wordlists and give input of hash. The insane thing about that is verbose was used as default mode and cannot be changed.After that we've come a long way I was thinking of getting more hash cracking options like MD5,SHA1,SHA5 etc instead of having only sha256. But the issue with this is I might have to reform the whole code from scratch because it's rust not like any other programming language everything is not that easy ;) . It could also a skill issue from my side too, But anyways the next update will not come any soon. However, When it releases it'll come with more features at least I can guarantee that. 
