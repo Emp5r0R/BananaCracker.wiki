@@ -1,5 +1,6 @@
 ## Trivial Issues
 1. From the recent update, in Multi-Fast mode when cracking hashes the output follows general numbering system in order for hashes count.As it works well at completion it shows total hashes got succeeded in cracking. This creates a problem where as it follows same numbering order for the whole program. The issue can be like this
+
    1.Hash x is cracked
    2.Hash y cannot be cracked
 -> 2.Hash z is cracked
